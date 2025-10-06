@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MyContiApp</string>
+    <string name="navigation_drawer_open">Deschide Meniu</string>
+    <string name="navigation_drawer_close">Închide Meniu</string>
+</resources>
